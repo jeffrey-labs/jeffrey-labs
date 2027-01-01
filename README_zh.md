@@ -192,6 +192,14 @@
   <a href="https://orca.dev/" title="Orca"><img src="./assets/tools/orca.png" height="44" alt="Orca" /></a>
 </p>
 
+**操作系统**
+
+<p>
+  <a href="https://www.kernel.org/" title="Linux"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=linux&theme=light" /><img src="https://skillicons.dev/icons?i=linux&theme=light" height="44" alt="Linux" /></picture></a>
+  <a href="https://www.apple.com/macos/" title="macOS"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=apple&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=apple&theme=light" /><img src="https://skillicons.dev/icons?i=apple&theme=light" height="44" alt="macOS" /></picture></a>
+  <a href="https://www.microsoft.com/windows/" title="Windows"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=windows&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=windows&theme=light" /><img src="https://skillicons.dev/icons?i=windows&theme=light" height="44" alt="Windows" /></picture></a>
+</p>
+
 <p>
   <a href="https://www.langchain.com/"><img src="https://img.shields.io/badge/LangChain-1e3a5f?style=flat-square&logo=langchain&logoColor=white" height="22" alt="LangChain" /></a>
   <a href="https://www.langchain.com/langgraph"><img src="https://img.shields.io/badge/LangGraph-2563eb?style=flat-square" height="22" alt="LangGraph" /></a>
