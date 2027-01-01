@@ -35,6 +35,9 @@
 
 ## <img src="./assets/navigation/icon-about.svg" width="20" align="absmiddle" /> About Me
 
+<details>
+  <summary><b>Click to expand: Engineering &amp; AI Focus · Education</b></summary>
+
 ### Engineering & AI Focus
 - 🏗️ **Backend & Cloud-Native Architect** with **10+ years** of experience building mission-critical distributed systems across **fintech** (cross-border settlement, wealth management, payment accounts) and **e-commerce fulfillment**.
 - 🤖 **Agentic AI Infrastructure**: Hands-on 0-to-1 delivery across **RAG**, **ChatBI (NL2SQL)**, **AI/API Gateways**, **MCP**, and **Agent Skills** — currently leading AI Agent R&D.
@@ -44,6 +47,8 @@
 ### Education
 - 🎓 **Shanghai University of Finance and Economics** — School of Information Management and Engineering, In-Service Master's Program (Coursework Completed)
 - 🎓 **Changzhou University** — B.Eng. in Computer Science and Technology
+
+</details>
 
 ---
 
