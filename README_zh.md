@@ -179,7 +179,7 @@
 **AI Tools**
 
 <p>
-  <a href="https://openai.com/codex/" title="OpenAI Codex"><img src="./assets/tools/codex.svg" height="44" alt="Codex" /></a>
+  <a href="https://openai.com/codex/" title="OpenAI Codex"><img src="./assets/tools/codex.png" height="44" alt="Codex" /></a>
   <a href="https://claude.ai/code" title="Claude Code"><img src="./assets/tools/claude-code.svg" height="44" alt="Claude Code" /></a>
   <a href="https://gemini.google.com/" title="Google Gemini"><img src="./assets/tools/gemini.svg" height="44" alt="Gemini" /></a>
   <a href="https://grok.com/" title="xAI Grok"><img src="./assets/tools/grok.svg" height="44" alt="Grok" /></a>
