@@ -6,6 +6,7 @@
   </picture>
 </p>
 
+<!--
 <p align="center">
   <a href="https://jeffrey-labs.github.io/"><img src="https://img.shields.io/badge/个人主页_%26_简历-1e3a5f?style=flat-square&logo=googlechrome&logoColor=white" height="23" alt="个人主页与简历" /></a>
   <a href="mailto:19901712802@163.com"><img src="https://img.shields.io/badge/邮箱-2563eb?style=flat-square&logo=maildotru&logoColor=white" height="23" alt="邮箱" /></a>
@@ -14,6 +15,7 @@
   <a href="https://orcid.org/0009-0009-5568-8790"><img src="https://img.shields.io/badge/ORCID-1e3a5f?style=flat-square&logo=orcid&logoColor=white" height="23" alt="ORCID" /></a>
   <a href="https://www.alphaxiv.org/@jeffery-jiang"><img src="https://img.shields.io/badge/alphaXiv-2563eb?style=flat-square&logo=arxiv&logoColor=white" height="23" alt="alphaXiv" /></a>
 </p>
+-->
 
 <p align="center">
   <a href="./README.md"><img src="./assets/actions/language-zh.svg" height="24" alt="English" /></a>
