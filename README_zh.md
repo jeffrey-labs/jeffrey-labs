@@ -56,6 +56,9 @@
 
 ## <img src="./assets/navigation/icon-projects.svg" width="20" align="absmiddle" /> 开源项目
 
+<details>
+  <summary><b>点击展开：6 个精选开源项目与社区贡献</b></summary>
+
 <table width="100%">
   <tr>
     <td colspan="2" valign="top">
@@ -133,6 +136,8 @@
     <li><b>开源社区贡献：</b>向 <a href="https://github.com/Kong/kong">Kong/kong</a> 提交过代码修复；活跃于 <code>@apache</code>、<code>@Kong</code>、<code>@alibaba</code> 等开源生态。</li>
     <li><b>工程与 AI 学习沉淀：</b><a href="https://github.com/jeffrey-labs/spring-ai-learning">spring-ai-learning</a> · <a href="https://github.com/jeffrey-labs/fastapi-learning">fastapi-learning</a> · <a href="https://github.com/jeffrey-labs/go-learning">go-learning</a> · <a href="https://github.com/jeffrey-labs/rust-common">rust-common</a> · <a href="https://github.com/jeffrey-labs/csharp-learning">csharp-learning</a> · <a href="https://github.com/jeffrey-labs/java-architecture-learning">java-architecture-learning</a></li>
   </ul>
+</details>
+
 </details>
 
 ---

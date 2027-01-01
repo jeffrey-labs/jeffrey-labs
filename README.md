@@ -56,6 +56,9 @@
 
 ## <img src="./assets/navigation/icon-projects.svg" width="20" align="absmiddle" /> Open Source & Projects
 
+<details>
+  <summary><b>Click to expand: 6 Featured Projects &amp; Open Source Community</b></summary>
+
 <table width="100%">
   <tr>
     <td colspan="2" valign="top">
@@ -133,6 +136,8 @@
     <li><b>Upstream Contributions &amp; Orgs:</b> Contributed fixes to <a href="https://github.com/Kong/kong">Kong/kong</a> · Member / Contributor around <code>@apache</code>, <code>@Kong</code>, <code>@alibaba</code>.</li>
     <li><b>Engineering &amp; AI Playgrounds:</b> <a href="https://github.com/jeffrey-labs/spring-ai-learning">spring-ai-learning</a> · <a href="https://github.com/jeffrey-labs/fastapi-learning">fastapi-learning</a> · <a href="https://github.com/jeffrey-labs/go-learning">go-learning</a> · <a href="https://github.com/jeffrey-labs/rust-common">rust-common</a> · <a href="https://github.com/jeffrey-labs/csharp-learning">csharp-learning</a> · <a href="https://github.com/jeffrey-labs/java-architecture-learning">java-architecture-learning</a></li>
   </ul>
+</details>
+
 </details>
 
 ---
