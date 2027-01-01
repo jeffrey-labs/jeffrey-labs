@@ -163,7 +163,7 @@
   <a href="https://prometheus.io/" title="Prometheus"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=prometheus&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=prometheus&theme=light" /><img src="https://skillicons.dev/icons?i=prometheus&theme=light" height="44" alt="Prometheus" /></picture></a>
 </p>
 
-**Frontend, Desktop & Agentic AI Stack**
+**Frontend & Desktop**
 
 <p>
   <a href="https://react.dev/" title="React"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react&theme=light" /><img src="https://skillicons.dev/icons?i=react&theme=light" height="44" alt="React" /></picture></a>
@@ -174,6 +174,22 @@
   <a href="https://github.com/features/actions" title="GitHub Actions"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=githubactions&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=githubactions&theme=light" /><img src="https://skillicons.dev/icons?i=githubactions&theme=light" height="44" alt="GitHub Actions" /></picture></a>
   <a href="https://www.kernel.org/" title="Linux"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=linux&theme=light" /><img src="https://skillicons.dev/icons?i=linux&theme=light" height="44" alt="Linux" /></picture></a>
   <a href="https://code.visualstudio.com/" title="VS Code"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vscode&theme=light" /><img src="https://skillicons.dev/icons?i=vscode&theme=light" height="44" alt="VS Code" /></picture></a>
+</p>
+
+**AI Tools**
+
+<p>
+  <a href="https://openai.com/codex/" title="OpenAI Codex"><img src="./assets/tools/codex.svg" height="52" alt="Codex" /></a>
+  <a href="https://claude.ai/code" title="Claude Code"><img src="./assets/tools/claude-code.svg" height="52" alt="Claude Code" /></a>
+  <a href="https://gemini.google.com/" title="Google Gemini"><img src="./assets/tools/gemini.svg" height="52" alt="Gemini" /></a>
+  <a href="https://grok.com/" title="xAI Grok"><img src="./assets/tools/grok.svg" height="52" alt="Grok" /></a>
+  <a href="https://www.deepseek.com/" title="DeepSeek"><img src="./assets/tools/deepseek.svg" height="52" alt="DeepSeek" /></a>
+  <a href="https://kimi.moonshot.cn/" title="Kimi"><img src="./assets/tools/kimi.svg" height="52" alt="Kimi" /></a>
+  <a href="https://chatglm.cn/" title="Zhipu GLM"><img src="./assets/tools/glm.svg" height="52" alt="GLM" /></a>
+  <a href="https://github.com/earendil-works/pi" title="Pi Coding Agent"><img src="./assets/tools/pi.svg" height="52" alt="Pi" /></a>
+  <a href="https://openclaw.ai/" title="OpenClaw"><img src="./assets/tools/openclaw.svg" height="52" alt="OpenClaw" /></a>
+  <a href="https://github.com/NousResearch/hermes-agent" title="Nous Hermes Agent"><img src="./assets/tools/hermes.svg" height="52" alt="Hermes" /></a>
+  <a href="https://orca.dev/" title="Orca"><img src="./assets/tools/orca.svg" height="52" alt="Orca" /></a>
 </p>
 
 <p>
