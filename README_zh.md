@@ -179,17 +179,17 @@
 **AI Tools**
 
 <p>
-  <a href="https://openai.com/codex/" title="OpenAI Codex"><img src="./assets/tools/codex.svg" height="52" alt="Codex" /></a>
-  <a href="https://claude.ai/code" title="Claude Code"><img src="./assets/tools/claude-code.svg" height="52" alt="Claude Code" /></a>
-  <a href="https://gemini.google.com/" title="Google Gemini"><img src="./assets/tools/gemini.svg" height="52" alt="Gemini" /></a>
-  <a href="https://grok.com/" title="xAI Grok"><img src="./assets/tools/grok.svg" height="52" alt="Grok" /></a>
-  <a href="https://www.deepseek.com/" title="DeepSeek"><img src="./assets/tools/deepseek.svg" height="52" alt="DeepSeek" /></a>
-  <a href="https://kimi.moonshot.cn/" title="Kimi"><img src="./assets/tools/kimi.svg" height="52" alt="Kimi" /></a>
-  <a href="https://chatglm.cn/" title="智谱 GLM"><img src="./assets/tools/glm.svg" height="52" alt="GLM" /></a>
-  <a href="https://github.com/earendil-works/pi" title="Pi Coding Agent"><img src="./assets/tools/pi.svg" height="52" alt="Pi" /></a>
-  <a href="https://openclaw.ai/" title="OpenClaw"><img src="./assets/tools/openclaw.svg" height="52" alt="OpenClaw" /></a>
-  <a href="https://github.com/NousResearch/hermes-agent" title="Nous Hermes Agent"><img src="./assets/tools/hermes.svg" height="52" alt="Hermes" /></a>
-  <a href="https://orca.dev/" title="Orca"><img src="./assets/tools/orca.svg" height="52" alt="Orca" /></a>
+  <a href="https://openai.com/codex/" title="OpenAI Codex"><img src="./assets/tools/codex.svg" height="44" alt="Codex" /></a>
+  <a href="https://claude.ai/code" title="Claude Code"><img src="./assets/tools/claude-code.svg" height="44" alt="Claude Code" /></a>
+  <a href="https://gemini.google.com/" title="Google Gemini"><img src="./assets/tools/gemini.svg" height="44" alt="Gemini" /></a>
+  <a href="https://grok.com/" title="xAI Grok"><img src="./assets/tools/grok.svg" height="44" alt="Grok" /></a>
+  <a href="https://www.deepseek.com/" title="DeepSeek"><img src="./assets/tools/deepseek.svg" height="44" alt="DeepSeek" /></a>
+  <a href="https://kimi.moonshot.cn/" title="Kimi"><img src="./assets/tools/kimi.svg" height="44" alt="Kimi" /></a>
+  <a href="https://chatglm.cn/" title="智谱 GLM"><img src="./assets/tools/glm.svg" height="44" alt="GLM" /></a>
+  <a href="https://github.com/earendil-works/pi" title="Pi Coding Agent"><img src="./assets/tools/pi.png" height="44" alt="Pi" /></a>
+  <a href="https://openclaw.ai/" title="OpenClaw"><img src="./assets/tools/openclaw.svg" height="44" alt="OpenClaw" /></a>
+  <a href="https://github.com/NousResearch/hermes-agent" title="Nous Hermes Agent"><img src="./assets/tools/hermes.png" height="44" alt="Hermes" /></a>
+  <a href="https://orca.dev/" title="Orca"><img src="./assets/tools/orca.png" height="44" alt="Orca" /></a>
 </p>
 
 <p>

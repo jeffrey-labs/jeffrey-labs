@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none" role="img" aria-label="Orca">
-  <rect x="1" y="1" width="62" height="62" rx="14" fill="#082f49" stroke="#0ea5e9" stroke-width="1.5"/>
-  <g transform="translate(14, 8)">
-    <path d="M6 25c4-2 6-13 13-17 1 5-1 9 2 11 3 2 7 2 9 6H6z" fill="#38bdf8"/><path d="M16 14c1.5 1.5 2 3.5 1.5 5.5" stroke="#082f49" stroke-width="2" stroke-linecap="round"/>
-  </g>
-  <text x="32" y="55" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Arial, sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.2" fill="#e0f2fe">Orca</text>
-</svg>
