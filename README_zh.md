@@ -7,18 +7,18 @@
 </p>
 
 <p align="center">
-  <a href="https://jeffrey-labs.github.io/"><img src="https://img.shields.io/badge/个人主页_%26_简历-14532d?style=flat-square&logo=googlechrome&logoColor=white" height="23" alt="个人主页与简历" /></a>
-  <a href="mailto:19901712802@163.com"><img src="https://img.shields.io/badge/邮箱-2da44e?style=flat-square&logo=maildotru&logoColor=white" height="23" alt="邮箱" /></a>
-  <a href="https://www.linkedin.com/in/chunmingjiang/"><img src="https://img.shields.io/badge/LinkedIn-14532d?style=flat-square&logo=linkedin&logoColor=white" height="23" alt="LinkedIn" /></a>
-  <a href="https://x.com/jeffrey_azcoder"><img src="https://img.shields.io/badge/X_%40jeffrey__azcoder-2da44e?style=flat-square&logo=x&logoColor=white" height="23" alt="X" /></a>
-  <a href="https://orcid.org/0009-0009-5568-8790"><img src="https://img.shields.io/badge/ORCID-14532d?style=flat-square&logo=orcid&logoColor=white" height="23" alt="ORCID" /></a>
-  <a href="https://www.alphaxiv.org/@jeffery-jiang"><img src="https://img.shields.io/badge/alphaXiv-2da44e?style=flat-square&logo=arxiv&logoColor=white" height="23" alt="alphaXiv" /></a>
+  <a href="https://jeffrey-labs.github.io/"><img src="https://img.shields.io/badge/个人主页_%26_简历-1e3a5f?style=flat-square&logo=googlechrome&logoColor=white" height="23" alt="个人主页与简历" /></a>
+  <a href="mailto:19901712802@163.com"><img src="https://img.shields.io/badge/邮箱-2563eb?style=flat-square&logo=maildotru&logoColor=white" height="23" alt="邮箱" /></a>
+  <a href="https://www.linkedin.com/in/chunmingjiang/"><img src="https://img.shields.io/badge/LinkedIn-1e3a5f?style=flat-square&logo=linkedin&logoColor=white" height="23" alt="LinkedIn" /></a>
+  <a href="https://x.com/jeffrey_azcoder"><img src="https://img.shields.io/badge/X_%40jeffrey__azcoder-2563eb?style=flat-square&logo=x&logoColor=white" height="23" alt="X" /></a>
+  <a href="https://orcid.org/0009-0009-5568-8790"><img src="https://img.shields.io/badge/ORCID-1e3a5f?style=flat-square&logo=orcid&logoColor=white" height="23" alt="ORCID" /></a>
+  <a href="https://www.alphaxiv.org/@jeffery-jiang"><img src="https://img.shields.io/badge/alphaXiv-2563eb?style=flat-square&logo=arxiv&logoColor=white" height="23" alt="alphaXiv" /></a>
 </p>
 
 <p align="center">
   <a href="./README.md"><img src="./assets/actions/language-zh.svg" height="24" alt="English" /></a>
   &nbsp;
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=jeffrey-labs.jeffrey-labs&left_color=14532d&right_color=2da44e&left_text=Profile%20Views" height="24" alt="Profile Views" />
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=jeffrey-labs.jeffrey-labs&left_color=1e3a5f&right_color=2563eb&left_text=Profile%20Views" height="24" alt="Profile Views" />
 </p>
 
 <p align="center">
@@ -55,7 +55,7 @@
       <sub>01 · AGENT SKILL · 开源仓库深度导读</sub><br /><br />
       <img src="./assets/projects/repo-omni.svg" width="24" align="absmiddle" />
       &nbsp;<b><a href="https://github.com/jeffrey-labs/repo-omni">RepoOmni</a></b>
-      &nbsp;<a href="https://github.com/jeffrey-labs/repo-omni"><img src="https://img.shields.io/github/stars/jeffrey-labs/repo-omni?style=flat-square&color=2da44e&labelColor=14532d" align="absmiddle" /></a>
+      &nbsp;<a href="https://github.com/jeffrey-labs/repo-omni"><img src="https://img.shields.io/github/stars/jeffrey-labs/repo-omni?style=flat-square&color=2563eb&labelColor=1e3a5f" align="absmiddle" /></a>
       <br />
       <sub>语言无关的 Agent Skill，帮助开发者快速吃透任意陌生开源仓库——从构建逻辑、系统架构到核心执行链路。</sub>
       <br /><br />
@@ -67,7 +67,7 @@
       <sub>02 · 桌面 AI 编程助手 · TAURI 2 / RUST / REACT</sub><br /><br />
       <img src="./assets/projects/desktop-agent.svg" width="24" align="absmiddle" />
       &nbsp;<b><a href="https://github.com/jeffrey-labs/desktop-agent">Desktop Agent</a></b>
-      &nbsp;<a href="https://github.com/jeffrey-labs/desktop-agent"><img src="https://img.shields.io/github/stars/jeffrey-labs/desktop-agent?style=flat-square&color=2da44e&labelColor=14532d" align="absmiddle" /></a>
+      &nbsp;<a href="https://github.com/jeffrey-labs/desktop-agent"><img src="https://img.shields.io/github/stars/jeffrey-labs/desktop-agent?style=flat-square&color=2563eb&labelColor=1e3a5f" align="absmiddle" /></a>
       <br />
       <sub>基于 Tauri 2 + Rust + React 的本地桌面 AI 编程助手。</sub>
       <br /><br />
@@ -77,7 +77,7 @@
       <sub>03 · 轻量级 API 网关 · OPENRESTY / LUA / NEXT.JS</sub><br /><br />
       <img src="./assets/projects/mini-gateway.svg" width="24" align="absmiddle" />
       &nbsp;<b><a href="https://github.com/jeffrey-labs/mini-gateway">Mini Gateway</a></b>
-      &nbsp;<a href="https://github.com/jeffrey-labs/mini-gateway"><img src="https://img.shields.io/github/stars/jeffrey-labs/mini-gateway?style=flat-square&color=2da44e&labelColor=14532d" align="absmiddle" /></a>
+      &nbsp;<a href="https://github.com/jeffrey-labs/mini-gateway"><img src="https://img.shields.io/github/stars/jeffrey-labs/mini-gateway?style=flat-square&color=2563eb&labelColor=1e3a5f" align="absmiddle" /></a>
       <br />
       <sub>基于 OpenResty 的轻量级 API 网关与 Next.js 可视化管理台。</sub>
       <br /><br />
@@ -89,7 +89,7 @@
       <sub>04 · 量化数据与回测平台 · PYTHON / CLICKHOUSE</sub><br /><br />
       <img src="./assets/projects/qdata.svg" width="24" align="absmiddle" />
       &nbsp;<b><a href="https://github.com/jeffrey-labs/qdata">QData</a></b>
-      &nbsp;<a href="https://github.com/jeffrey-labs/qdata"><img src="https://img.shields.io/github/stars/jeffrey-labs/qdata?style=flat-square&color=2da44e&labelColor=14532d" align="absmiddle" /></a>
+      &nbsp;<a href="https://github.com/jeffrey-labs/qdata"><img src="https://img.shields.io/github/stars/jeffrey-labs/qdata?style=flat-square&color=2563eb&labelColor=1e3a5f" align="absmiddle" /></a>
       <br />
       <sub>A 股日频量化数据管道、Point-in-Time ClickHouse 数仓、因子回测与模拟交易闭环系统。</sub>
       <br /><br />
@@ -101,7 +101,7 @@
       <sub>05 · 分布式中间件 · JAVA / REDIS</sub><br /><br />
       <img src="./assets/projects/distributed-lock.svg" width="24" align="absmiddle" />
       &nbsp;<b><a href="https://github.com/jeffrey-labs/distributed-lock-starter">Distributed Lock Starter</a></b>
-      &nbsp;<a href="https://github.com/jeffrey-labs/distributed-lock-starter"><img src="https://img.shields.io/github/stars/jeffrey-labs/distributed-lock-starter?style=flat-square&color=2da44e&labelColor=14532d" align="absmiddle" /></a>
+      &nbsp;<a href="https://github.com/jeffrey-labs/distributed-lock-starter"><img src="https://img.shields.io/github/stars/jeffrey-labs/distributed-lock-starter?style=flat-square&color=2563eb&labelColor=1e3a5f" align="absmiddle" /></a>
       <br />
       <sub>开箱即用的 Spring Boot Redis 分布式锁组件。</sub>
       <br /><br />
@@ -201,15 +201,15 @@
 </p>
 
 <p>
-  <a href="https://www.langchain.com/"><img src="https://img.shields.io/badge/LangChain-14532d?style=flat-square&logo=langchain&logoColor=white" height="22" alt="LangChain" /></a>&nbsp;
-  <a href="https://www.langchain.com/langgraph"><img src="https://img.shields.io/badge/LangGraph-2da44e?style=flat-square" height="22" alt="LangGraph" /></a>&nbsp;
-  <a href="https://www.llamaindex.ai/"><img src="https://img.shields.io/badge/LlamaIndex-14532d?style=flat-square" height="22" alt="LlamaIndex" /></a>&nbsp;
-  <a href="https://modelcontextprotocol.io/"><img src="https://img.shields.io/badge/MCP-2da44e?style=flat-square" height="22" alt="MCP" /></a>&nbsp;
-  <a href="https://arxiv.org/abs/2005.11401"><img src="https://img.shields.io/badge/RAG_%26_NL2SQL-14532d?style=flat-square" height="22" alt="RAG & NL2SQL" /></a>&nbsp;
-  <a href="https://milvus.io/"><img src="https://img.shields.io/badge/Milvus-2da44e?style=flat-square&logo=milvus&logoColor=white" height="22" alt="Milvus" /></a>&nbsp;
-  <a href="https://clickhouse.com/"><img src="https://img.shields.io/badge/ClickHouse-14532d?style=flat-square&logo=clickhouse&logoColor=white" height="22" alt="ClickHouse" /></a>&nbsp;
-  <a href="https://openresty.org/"><img src="https://img.shields.io/badge/OpenResty-2da44e?style=flat-square&logo=nginx&logoColor=white" height="22" alt="OpenResty" /></a>&nbsp;
-  <a href="https://airflow.apache.org/"><img src="https://img.shields.io/badge/Apache_Airflow-14532d?style=flat-square&logo=apacheairflow&logoColor=white" height="22" alt="Apache Airflow" /></a>
+  <a href="https://www.langchain.com/"><img src="https://img.shields.io/badge/LangChain-1e3a5f?style=flat-square&logo=langchain&logoColor=white" height="22" alt="LangChain" /></a>&nbsp;
+  <a href="https://www.langchain.com/langgraph"><img src="https://img.shields.io/badge/LangGraph-2563eb?style=flat-square" height="22" alt="LangGraph" /></a>&nbsp;
+  <a href="https://www.llamaindex.ai/"><img src="https://img.shields.io/badge/LlamaIndex-1e3a5f?style=flat-square" height="22" alt="LlamaIndex" /></a>&nbsp;
+  <a href="https://modelcontextprotocol.io/"><img src="https://img.shields.io/badge/MCP-2563eb?style=flat-square" height="22" alt="MCP" /></a>&nbsp;
+  <a href="https://arxiv.org/abs/2005.11401"><img src="https://img.shields.io/badge/RAG_%26_NL2SQL-1e3a5f?style=flat-square" height="22" alt="RAG & NL2SQL" /></a>&nbsp;
+  <a href="https://milvus.io/"><img src="https://img.shields.io/badge/Milvus-2563eb?style=flat-square&logo=milvus&logoColor=white" height="22" alt="Milvus" /></a>&nbsp;
+  <a href="https://clickhouse.com/"><img src="https://img.shields.io/badge/ClickHouse-1e3a5f?style=flat-square&logo=clickhouse&logoColor=white" height="22" alt="ClickHouse" /></a>&nbsp;
+  <a href="https://openresty.org/"><img src="https://img.shields.io/badge/OpenResty-2563eb?style=flat-square&logo=nginx&logoColor=white" height="22" alt="OpenResty" /></a>&nbsp;
+  <a href="https://airflow.apache.org/"><img src="https://img.shields.io/badge/Apache_Airflow-1e3a5f?style=flat-square&logo=apacheairflow&logoColor=white" height="22" alt="Apache Airflow" /></a>
 </p>
 
 ---
