@@ -52,9 +52,9 @@
 <table width="100%">
   <tr>
     <td colspan="2" valign="top">
-      <sub>01 · AGENT SKILL · 开源仓库深度导读</sub><br />
-      <img src="./assets/projects/repo-omni.svg" width="28" align="left" />
-      &nbsp;&nbsp;<b><a href="https://github.com/jeffrey-labs/repo-omni">RepoOmni</a></b>
+      <sub>01 · AGENT SKILL · 开源仓库深度导读</sub><br /><br />
+      <img src="./assets/projects/repo-omni.svg" width="24" align="absmiddle" />
+      &nbsp;<b><a href="https://github.com/jeffrey-labs/repo-omni">RepoOmni</a></b>
       &nbsp;<a href="https://github.com/jeffrey-labs/repo-omni"><img src="https://img.shields.io/github/stars/jeffrey-labs/repo-omni?style=flat-square&color=2563eb&labelColor=1e3a5f" align="absmiddle" /></a>
       <br />
       <sub>语言无关的 Agent Skill，帮助开发者快速吃透任意陌生开源仓库——从构建逻辑、系统架构到核心执行链路。</sub>
@@ -64,9 +64,9 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <sub>02 · 桌面 AI 编程助手 · TAURI 2 / RUST / REACT</sub><br />
-      <img src="./assets/projects/desktop-agent.svg" width="28" align="left" />
-      &nbsp;&nbsp;<b><a href="https://github.com/jeffrey-labs/desktop-agent">Desktop Agent</a></b>
+      <sub>02 · 桌面 AI 编程助手 · TAURI 2 / RUST / REACT</sub><br /><br />
+      <img src="./assets/projects/desktop-agent.svg" width="24" align="absmiddle" />
+      &nbsp;<b><a href="https://github.com/jeffrey-labs/desktop-agent">Desktop Agent</a></b>
       &nbsp;<a href="https://github.com/jeffrey-labs/desktop-agent"><img src="https://img.shields.io/github/stars/jeffrey-labs/desktop-agent?style=flat-square&color=2563eb&labelColor=1e3a5f" align="absmiddle" /></a>
       <br />
       <sub>基于 Tauri 2 + Rust + React 的本地桌面 AI 编程助手。</sub>
@@ -74,9 +74,9 @@
       内置多模型路由、可视化 Diff 预览与工作区沙箱隔离，提供轻量流畅的原生本地 Agent 体验。
     </td>
     <td width="50%" valign="top">
-      <sub>03 · 轻量级 API 网关 · OPENRESTY / LUA / NEXT.JS</sub><br />
-      <img src="./assets/projects/mini-gateway.svg" width="28" align="left" />
-      &nbsp;&nbsp;<b><a href="https://github.com/jeffrey-labs/mini-gateway">Mini Gateway</a></b>
+      <sub>03 · 轻量级 API 网关 · OPENRESTY / LUA / NEXT.JS</sub><br /><br />
+      <img src="./assets/projects/mini-gateway.svg" width="24" align="absmiddle" />
+      &nbsp;<b><a href="https://github.com/jeffrey-labs/mini-gateway">Mini Gateway</a></b>
       &nbsp;<a href="https://github.com/jeffrey-labs/mini-gateway"><img src="https://img.shields.io/github/stars/jeffrey-labs/mini-gateway?style=flat-square&color=2563eb&labelColor=1e3a5f" align="absmiddle" /></a>
       <br />
       <sub>基于 OpenResty 的轻量级 API 网关与 Next.js 可视化管理台。</sub>
@@ -86,9 +86,9 @@
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <sub>04 · 量化数据与回测平台 · PYTHON / CLICKHOUSE</sub><br />
-      <img src="./assets/projects/qdata.svg" width="28" align="left" />
-      &nbsp;&nbsp;<b><a href="https://github.com/jeffrey-labs/qdata">QData</a></b>
+      <sub>04 · 量化数据与回测平台 · PYTHON / CLICKHOUSE</sub><br /><br />
+      <img src="./assets/projects/qdata.svg" width="24" align="absmiddle" />
+      &nbsp;<b><a href="https://github.com/jeffrey-labs/qdata">QData</a></b>
       &nbsp;<a href="https://github.com/jeffrey-labs/qdata"><img src="https://img.shields.io/github/stars/jeffrey-labs/qdata?style=flat-square&color=2563eb&labelColor=1e3a5f" align="absmiddle" /></a>
       <br />
       <sub>A 股日频量化数据管道、Point-in-Time ClickHouse 数仓、因子回测与模拟交易闭环系统。</sub>
@@ -98,9 +98,9 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <sub>05 · 分布式中间件 · JAVA / REDIS</sub><br />
-      <img src="./assets/projects/distributed-lock.svg" width="28" align="left" />
-      &nbsp;&nbsp;<b><a href="https://github.com/jeffrey-labs/distributed-lock-starter">Distributed Lock Starter</a></b>
+      <sub>05 · 分布式中间件 · JAVA / REDIS</sub><br /><br />
+      <img src="./assets/projects/distributed-lock.svg" width="24" align="absmiddle" />
+      &nbsp;<b><a href="https://github.com/jeffrey-labs/distributed-lock-starter">Distributed Lock Starter</a></b>
       &nbsp;<a href="https://github.com/jeffrey-labs/distributed-lock-starter"><img src="https://img.shields.io/github/stars/jeffrey-labs/distributed-lock-starter?style=flat-square&color=2563eb&labelColor=1e3a5f" align="absmiddle" /></a>
       <br />
       <sub>开箱即用的 Spring Boot Redis 分布式锁组件。</sub>
@@ -108,9 +108,9 @@
       解决多实例微服务下定时任务重复触发与并发竞态问题，已在金融级生产环境验证。
     </td>
     <td width="50%" valign="top">
-      <sub>06 · AGENT 协议与网关探索 · LUA / GO</sub><br />
-      <img src="./assets/projects/lua-mcp.svg" width="28" align="left" />
-      &nbsp;&nbsp;<b><a href="https://github.com/jeffrey-labs/lua-sdk">Lua MCP SDK</a> &amp; <a href="https://github.com/jeffrey-labs/open-gateway">Open Gateway</a></b>
+      <sub>06 · AGENT 协议与网关探索 · LUA / GO</sub><br /><br />
+      <img src="./assets/projects/lua-mcp.svg" width="24" align="absmiddle" />
+      &nbsp;<b><a href="https://github.com/jeffrey-labs/lua-sdk">Lua MCP SDK</a> &amp; <a href="https://github.com/jeffrey-labs/open-gateway">Open Gateway</a></b>
       <br />
       <sub>面向 Agentic AI 基础设施的协议 SDK 与网关实践。</sub>
       <br /><br />
@@ -136,9 +136,9 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,go,py,rust,cs,ts,spring,fastapi,lua&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,go,py,rust,cs,ts,spring,fastapi,lua&theme=light" />
-    <img src="https://skillicons.dev/icons?i=java,go,py,rust,cs,ts,spring,fastapi,lua&theme=light" alt="编程语言与后端框架" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cgo%2Cpy%2Crust%2Ccs%2Cts%2Cspring%2Cfastapi%2Clua&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java%2Cgo%2Cpy%2Crust%2Ccs%2Cts%2Cspring%2Cfastapi%2Clua&theme=light" />
+    <img src="https://skillicons.dev/icons?i=java%2Cgo%2Cpy%2Crust%2Ccs%2Cts%2Cspring%2Cfastapi%2Clua&theme=light" alt="编程语言与后端框架" />
   </picture>
 </p>
 
@@ -146,9 +146,9 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kafka,redis,mysql,postgres,mongodb,elasticsearch,docker,kubernetes,aws,nginx,grafana,prometheus&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=kafka,redis,mysql,postgres,mongodb,elasticsearch,docker,kubernetes,aws,nginx,grafana,prometheus&theme=light" />
-    <img src="https://skillicons.dev/icons?i=kafka,redis,mysql,postgres,mongodb,elasticsearch,docker,kubernetes,aws,nginx,grafana,prometheus&theme=light" alt="云原生与中间件" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kafka%2Credis%2Cmysql%2Cpostgres%2Cmongodb%2Celasticsearch%2Cdocker%2Ckubernetes%2Caws%2Cnginx%2Cgrafana%2Cprometheus&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=kafka%2Credis%2Cmysql%2Cpostgres%2Cmongodb%2Celasticsearch%2Cdocker%2Ckubernetes%2Caws%2Cnginx%2Cgrafana%2Cprometheus&theme=light" />
+    <img src="https://skillicons.dev/icons?i=kafka%2Credis%2Cmysql%2Cpostgres%2Cmongodb%2Celasticsearch%2Cdocker%2Ckubernetes%2Caws%2Cnginx%2Cgrafana%2Cprometheus&theme=light" alt="云原生与中间件" />
   </picture>
 </p>
 
@@ -156,9 +156,9 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,vue,nextjs,tauri,git,githubactions,linux,vscode&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,vue,nextjs,tauri,git,githubactions,linux,vscode&theme=light" />
-    <img src="https://skillicons.dev/icons?i=react,vue,nextjs,tauri,git,githubactions,linux,vscode&theme=light" alt="前端与工具" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cvue%2Cnextjs%2Ctauri%2Cgit%2Cgithubactions%2Clinux%2Cvscode&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Cvue%2Cnextjs%2Ctauri%2Cgit%2Cgithubactions%2Clinux%2Cvscode&theme=light" />
+    <img src="https://skillicons.dev/icons?i=react%2Cvue%2Cnextjs%2Ctauri%2Cgit%2Cgithubactions%2Clinux%2Cvscode&theme=light" alt="前端与工具" />
   </picture>
 </p>
 

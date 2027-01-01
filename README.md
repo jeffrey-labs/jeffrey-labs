@@ -52,9 +52,9 @@
 <table width="100%">
   <tr>
     <td colspan="2" valign="top">
-      <sub>01 · AGENT SKILL · CODEBASE INTELLIGENCE</sub><br />
-      <img src="./assets/projects/repo-omni.svg" width="28" align="left" />
-      &nbsp;&nbsp;<b><a href="https://github.com/jeffrey-labs/repo-omni">RepoOmni</a></b>
+      <sub>01 · AGENT SKILL · CODEBASE INTELLIGENCE</sub><br /><br />
+      <img src="./assets/projects/repo-omni.svg" width="24" align="absmiddle" />
+      &nbsp;<b><a href="https://github.com/jeffrey-labs/repo-omni">RepoOmni</a></b>
       &nbsp;<a href="https://github.com/jeffrey-labs/repo-omni"><img src="https://img.shields.io/github/stars/jeffrey-labs/repo-omni?style=flat-square&color=2563eb&labelColor=1e3a5f" align="absmiddle" /></a>
       <br />
       <sub>Language-agnostic Agent Skill for deep, progressive open-source repository onboarding — from architecture &amp; build pipelines to end-to-end execution flows.</sub>
@@ -64,9 +64,9 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <sub>02 · DESKTOP AI AGENT · TAURI 2 / RUST / REACT</sub><br />
-      <img src="./assets/projects/desktop-agent.svg" width="28" align="left" />
-      &nbsp;&nbsp;<b><a href="https://github.com/jeffrey-labs/desktop-agent">Desktop Agent</a></b>
+      <sub>02 · DESKTOP AI AGENT · TAURI 2 / RUST / REACT</sub><br /><br />
+      <img src="./assets/projects/desktop-agent.svg" width="24" align="absmiddle" />
+      &nbsp;<b><a href="https://github.com/jeffrey-labs/desktop-agent">Desktop Agent</a></b>
       &nbsp;<a href="https://github.com/jeffrey-labs/desktop-agent"><img src="https://img.shields.io/github/stars/jeffrey-labs/desktop-agent?style=flat-square&color=2563eb&labelColor=1e3a5f" align="absmiddle" /></a>
       <br />
       <sub>Local desktop AI coding assistant built with Tauri 2, Rust &amp; React.</sub>
@@ -74,9 +74,9 @@
       Supports multi-model routing, visual diff previews, and isolated workspace sandboxing for fast, native local agent workflows.
     </td>
     <td width="50%" valign="top">
-      <sub>03 · API GATEWAY · OPENRESTY / LUA / NEXT.JS</sub><br />
-      <img src="./assets/projects/mini-gateway.svg" width="28" align="left" />
-      &nbsp;&nbsp;<b><a href="https://github.com/jeffrey-labs/mini-gateway">Mini Gateway</a></b>
+      <sub>03 · API GATEWAY · OPENRESTY / LUA / NEXT.JS</sub><br /><br />
+      <img src="./assets/projects/mini-gateway.svg" width="24" align="absmiddle" />
+      &nbsp;<b><a href="https://github.com/jeffrey-labs/mini-gateway">Mini Gateway</a></b>
       &nbsp;<a href="https://github.com/jeffrey-labs/mini-gateway"><img src="https://img.shields.io/github/stars/jeffrey-labs/mini-gateway?style=flat-square&color=2563eb&labelColor=1e3a5f" align="absmiddle" /></a>
       <br />
       <sub>Lightweight OpenResty API gateway with a Next.js management console.</sub>
@@ -86,9 +86,9 @@
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <sub>04 · QUANT DATA PLATFORM · PYTHON / CLICKHOUSE</sub><br />
-      <img src="./assets/projects/qdata.svg" width="28" align="left" />
-      &nbsp;&nbsp;<b><a href="https://github.com/jeffrey-labs/qdata">QData</a></b>
+      <sub>04 · QUANT DATA PLATFORM · PYTHON / CLICKHOUSE</sub><br /><br />
+      <img src="./assets/projects/qdata.svg" width="24" align="absmiddle" />
+      &nbsp;<b><a href="https://github.com/jeffrey-labs/qdata">QData</a></b>
       &nbsp;<a href="https://github.com/jeffrey-labs/qdata"><img src="https://img.shields.io/github/stars/jeffrey-labs/qdata?style=flat-square&color=2563eb&labelColor=1e3a5f" align="absmiddle" /></a>
       <br />
       <sub>End-to-end A-share daily quant data pipeline, Point-in-Time ClickHouse warehouse, factor backtesting &amp; paper-trading platform.</sub>
@@ -98,9 +98,9 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <sub>05 · DISTRIBUTED SYSTEMS · JAVA / REDIS</sub><br />
-      <img src="./assets/projects/distributed-lock.svg" width="28" align="left" />
-      &nbsp;&nbsp;<b><a href="https://github.com/jeffrey-labs/distributed-lock-starter">Distributed Lock Starter</a></b>
+      <sub>05 · DISTRIBUTED SYSTEMS · JAVA / REDIS</sub><br /><br />
+      <img src="./assets/projects/distributed-lock.svg" width="24" align="absmiddle" />
+      &nbsp;<b><a href="https://github.com/jeffrey-labs/distributed-lock-starter">Distributed Lock Starter</a></b>
       &nbsp;<a href="https://github.com/jeffrey-labs/distributed-lock-starter"><img src="https://img.shields.io/github/stars/jeffrey-labs/distributed-lock-starter?style=flat-square&color=2563eb&labelColor=1e3a5f" align="absmiddle" /></a>
       <br />
       <sub>Reusable Redis distributed-lock starter for Spring Boot microservices.</sub>
@@ -108,9 +108,9 @@
       Eliminates duplicate scheduled-task execution and race conditions across multi-instance production deployments with minimal boilerplate.
     </td>
     <td width="50%" valign="top">
-      <sub>06 · AGENT PROTOCOL &amp; GATEWAY · LUA / GO</sub><br />
-      <img src="./assets/projects/lua-mcp.svg" width="28" align="left" />
-      &nbsp;&nbsp;<b><a href="https://github.com/jeffrey-labs/lua-sdk">Lua MCP SDK</a> &amp; <a href="https://github.com/jeffrey-labs/open-gateway">Open Gateway</a></b>
+      <sub>06 · AGENT PROTOCOL &amp; GATEWAY · LUA / GO</sub><br /><br />
+      <img src="./assets/projects/lua-mcp.svg" width="24" align="absmiddle" />
+      &nbsp;<b><a href="https://github.com/jeffrey-labs/lua-sdk">Lua MCP SDK</a> &amp; <a href="https://github.com/jeffrey-labs/open-gateway">Open Gateway</a></b>
       <br />
       <sub>Protocol tooling and gateway explorations for Agentic AI infra.</sub>
       <br /><br />
@@ -136,9 +136,9 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,go,py,rust,cs,ts,spring,fastapi,lua&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,go,py,rust,cs,ts,spring,fastapi,lua&theme=light" />
-    <img src="https://skillicons.dev/icons?i=java,go,py,rust,cs,ts,spring,fastapi,lua&theme=light" alt="Languages & Backend Frameworks" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cgo%2Cpy%2Crust%2Ccs%2Cts%2Cspring%2Cfastapi%2Clua&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java%2Cgo%2Cpy%2Crust%2Ccs%2Cts%2Cspring%2Cfastapi%2Clua&theme=light" />
+    <img src="https://skillicons.dev/icons?i=java%2Cgo%2Cpy%2Crust%2Ccs%2Cts%2Cspring%2Cfastapi%2Clua&theme=light" alt="Languages & Backend Frameworks" />
   </picture>
 </p>
 
@@ -146,9 +146,9 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kafka,redis,mysql,postgres,mongodb,elasticsearch,docker,kubernetes,aws,nginx,grafana,prometheus&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=kafka,redis,mysql,postgres,mongodb,elasticsearch,docker,kubernetes,aws,nginx,grafana,prometheus&theme=light" />
-    <img src="https://skillicons.dev/icons?i=kafka,redis,mysql,postgres,mongodb,elasticsearch,docker,kubernetes,aws,nginx,grafana,prometheus&theme=light" alt="Cloud-Native, Data & Middleware" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kafka%2Credis%2Cmysql%2Cpostgres%2Cmongodb%2Celasticsearch%2Cdocker%2Ckubernetes%2Caws%2Cnginx%2Cgrafana%2Cprometheus&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=kafka%2Credis%2Cmysql%2Cpostgres%2Cmongodb%2Celasticsearch%2Cdocker%2Ckubernetes%2Caws%2Cnginx%2Cgrafana%2Cprometheus&theme=light" />
+    <img src="https://skillicons.dev/icons?i=kafka%2Credis%2Cmysql%2Cpostgres%2Cmongodb%2Celasticsearch%2Cdocker%2Ckubernetes%2Caws%2Cnginx%2Cgrafana%2Cprometheus&theme=light" alt="Cloud-Native, Data & Middleware" />
   </picture>
 </p>
 
@@ -156,9 +156,9 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,vue,nextjs,tauri,git,githubactions,linux,vscode&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,vue,nextjs,tauri,git,githubactions,linux,vscode&theme=light" />
-    <img src="https://skillicons.dev/icons?i=react,vue,nextjs,tauri,git,githubactions,linux,vscode&theme=light" alt="Frontend & Tooling" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cvue%2Cnextjs%2Ctauri%2Cgit%2Cgithubactions%2Clinux%2Cvscode&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Cvue%2Cnextjs%2Ctauri%2Cgit%2Cgithubactions%2Clinux%2Cvscode&theme=light" />
+    <img src="https://skillicons.dev/icons?i=react%2Cvue%2Cnextjs%2Ctauri%2Cgit%2Cgithubactions%2Clinux%2Cvscode&theme=light" alt="Frontend & Tooling" />
   </picture>
 </p>
 
