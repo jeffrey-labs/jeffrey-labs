@@ -2,27 +2,28 @@
   <defs>
     <linearGradient id="bg-dark" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#111b2e"/>
+      <stop offset="52%" stop-color="#0f1e17"/>
+      <stop offset="100%" stop-color="#132a1e"/>
     </linearGradient>
     <linearGradient id="accent-bar-dark" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#1e3a5f"/>
-      <stop offset="55%" stop-color="#2563eb"/>
-      <stop offset="100%" stop-color="#0ea5e9"/>
+      <stop offset="0%" stop-color="#14532d"/>
+      <stop offset="55%" stop-color="#16a34a"/>
+      <stop offset="100%" stop-color="#9be9a8"/>
     </linearGradient>
     <radialGradient id="glow-dark" cx="78%" cy="50%" r="36%">
-      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#2563eb" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#9be9a8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#9be9a8" stop-opacity="0"/>
     </radialGradient>
     <pattern id="grid-dark" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#30363d" stroke-opacity="0.45" stroke-width="0.8"/>
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#9be9a8" stroke-opacity="0.08" stroke-width="0.8"/>
     </pattern>
     <marker id="arrow-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#38bdf8"/>
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#9be9a8"/>
     </marker>
   </defs>
 
   <!-- Base Container -->
-  <rect x="1" y="1" width="1198" height="298" rx="16" fill="url(#bg-dark)" stroke="#30363d" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="298" rx="16" fill="url(#bg-dark)" stroke="#234932" stroke-width="1.5"/>
   <rect x="1" y="1" width="1198" height="298" rx="16" fill="url(#grid-dark)"/>
   <rect x="1" y="1" width="1198" height="298" rx="16" fill="url(#glow-dark)"/>
   <rect x="44" y="1" width="220" height="4" rx="2" fill="url(#accent-bar-dark)"/>
@@ -30,71 +31,71 @@
   <!-- Left Content -->
   <g transform="translate(48, 42)">
     <!-- Kicker Pill -->
-    <rect x="0" y="0" width="324" height="28" rx="14" fill="#16243d" stroke="#1e3a5f" stroke-width="1"/>
-    <circle cx="16" cy="14" r="4" fill="#38bdf8"/>
-    <text x="29" y="18.5" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#93c5fd">ARCHITECT · AGENT INFRA · OPEN SOURCE</text>
+    <rect x="0" y="0" width="324" height="28" rx="14" fill="#132e1f" stroke="#235a3a" stroke-width="1"/>
+    <circle cx="16" cy="14" r="4" fill="#9be9a8"/>
+    <text x="29" y="18.5" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#9be9a8">ARCHITECT · AGENT INFRA · OPEN SOURCE</text>
 
     <!-- Main Name -->
-    <text x="0" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.8" fill="#f8fafc">Chunming Jiang <tspan fill="#60a5fa" font-weight="600">/ Jeffrey</tspan></text>
+    <text x="0" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.8" fill="#f0fdf4">Chunming Jiang <tspan fill="#9be9a8" font-weight="600">/ Jeffrey</tspan></text>
 
     <!-- Subtitle -->
-    <text x="0" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="600" fill="#cbd5e1">Full-Stack &amp; Cloud-Native Architect · Agentic AI Infra</text>
+    <text x="0" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="600" fill="#d1fae5">Full-Stack &amp; Cloud-Native Architect · Agentic AI Infra</text>
 
     <!-- Meta -->
-    <text x="0" y="160" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" fill="#94a3b8">@jeffrey-labs  ·  Shanghai, China  ·  10+ Years Distributed Systems &amp; GenAI</text>
+    <text x="0" y="160" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" fill="#86efac">@jeffrey-labs  ·  Shanghai, China  ·  10+ Years Distributed Systems &amp; GenAI</text>
 
     <!-- Focus Tags -->
     <g transform="translate(0, 184)">
-      <rect x="0" y="0" width="114" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
-      <text x="57" y="18.5" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" fill="#cbd5e1">Java / Go / Rust</text>
+      <rect x="0" y="0" width="114" height="28" rx="6" fill="#12231a" stroke="#234932" stroke-width="1"/>
+      <text x="57" y="18.5" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" fill="#bbf7d0">Java / Go / Rust</text>
 
-      <rect x="124" y="0" width="128" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
-      <text x="188" y="18.5" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" fill="#cbd5e1">MCP &amp; Agent Skills</text>
+      <rect x="124" y="0" width="128" height="28" rx="6" fill="#12231a" stroke="#234932" stroke-width="1"/>
+      <text x="188" y="18.5" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" fill="#bbf7d0">MCP &amp; Agent Skills</text>
 
-      <rect x="262" y="0" width="114" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
-      <text x="319" y="18.5" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" fill="#cbd5e1">AI / API Gateways</text>
+      <rect x="262" y="0" width="114" height="28" rx="6" fill="#12231a" stroke="#234932" stroke-width="1"/>
+      <text x="319" y="18.5" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" fill="#bbf7d0">AI / API Gateways</text>
 
-      <rect x="386" y="0" width="116" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
-      <text x="444" y="18.5" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" fill="#cbd5e1">RAG &amp; FinTech</text>
+      <rect x="386" y="0" width="116" height="28" rx="6" fill="#12231a" stroke="#234932" stroke-width="1"/>
+      <text x="444" y="18.5" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" fill="#bbf7d0">RAG &amp; FinTech</text>
     </g>
   </g>
 
   <!-- Right Architecture Diagram Panel -->
   <g transform="translate(720, 30)">
-    <rect x="0" y="0" width="436" height="240" rx="14" fill="#131924" stroke="#26334a" stroke-width="1.2"/>
-    <text x="18" y="24" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.1" fill="#94a3b8">SYSTEMS × AGENTIC ARCHITECTURE</text>
-    <circle cx="404" cy="20" r="3.5" fill="#2563eb"/>
-    <circle cx="416" cy="20" r="3.5" fill="#0ea5e9"/>
+    <rect x="0" y="0" width="436" height="240" rx="14" fill="#0f1b15" stroke="#234932" stroke-width="1.2"/>
+    <text x="18" y="24" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.1" fill="#86efac">SYSTEMS × AGENTIC ARCHITECTURE</text>
+    <circle cx="404" cy="20" r="3.5" fill="#16a34a"/>
+    <circle cx="416" cy="20" r="3.5" fill="#9be9a8"/>
 
     <!-- Connecting Lines -->
-    <path d="M 148 76 L 178 106" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arrow-dark)"/>
-    <path d="M 288 76 L 258 106" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arrow-dark)"/>
-    <path d="M 178 158 L 148 184" stroke="#38bdf8" stroke-width="1.6" marker-end="url(#arrow-dark)"/>
-    <path d="M 258 158 L 288 184" stroke="#38bdf8" stroke-width="1.6" marker-end="url(#arrow-dark)"/>
+    <path d="M 148 76 L 178 106" stroke="#9be9a8" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arrow-dark)"/>
+    <path d="M 288 76 L 258 106" stroke="#9be9a8" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arrow-dark)"/>
+    <path d="M 178 158 L 148 184" stroke="#9be9a8" stroke-width="1.6" marker-end="url(#arrow-dark)"/>
+    <path d="M 258 158 L 288 184" stroke="#9be9a8" stroke-width="1.6" marker-end="url(#arrow-dark)"/>
 
     <!-- Top-Left Node: AI Gateway -->
-    <rect x="18" y="42" width="144" height="46" rx="8" fill="#161f30" stroke="#334155" stroke-width="1"/>
-    <text x="32" y="61" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#f1f5f9">AI GATEWAY</text>
-    <text x="32" y="77" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#94a3b8">OpenResty · Rate Limit</text>
+    <rect x="18" y="42" width="144" height="46" rx="8" fill="#14261d" stroke="#255238" stroke-width="1"/>
+    <text x="32" y="61" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#f0fdf4">AI GATEWAY</text>
+    <text x="32" y="77" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#86efac">OpenResty · Rate Limit</text>
 
     <!-- Top-Right Node: Agent Skills -->
-    <rect x="274" y="42" width="144" height="46" rx="8" fill="#161f30" stroke="#334155" stroke-width="1"/>
-    <text x="288" y="61" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#f1f5f9">AGENT SKILLS</text>
-    <text x="288" y="77" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#94a3b8">MCP · Tauri · Harness</text>
+    <rect x="274" y="42" width="144" height="46" rx="8" fill="#14261d" stroke="#255238" stroke-width="1"/>
+    <text x="288" y="61" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#f0fdf4">AGENT SKILLS</text>
+    <text x="288" y="77" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#86efac">MCP · Tauri · Harness</text>
 
     <!-- Center Core Node -->
-    <rect x="136" y="102" width="164" height="58" rx="12" fill="#1e3a5f" stroke="#38bdf8" stroke-width="2"/>
-    <text x="218" y="127" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700" letter-spacing="0.8" fill="#f8fafc">CORE ENGINE</text>
-    <text x="218" y="145" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#93c5fd">High-TPS · Low-Latency</text>
+    <rect x="136" y="102" width="164" height="58" rx="12" fill="#14532d" stroke="#9be9a8" stroke-width="2"/>
+    <text x="218" y="127" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700" letter-spacing="0.8" fill="#f0fdf4">CORE ENGINE</text>
+    <text x="218" y="145" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#9be9a8">High-TPS · Low-Latency</text>
 
     <!-- Bottom-Left Node: FinTech & Data -->
-    <rect x="18" y="178" width="144" height="46" rx="8" fill="#161f30" stroke="#334155" stroke-width="1"/>
-    <text x="32" y="197" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#f1f5f9">FINTECH · QUANT</text>
-    <text x="32" y="213" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#94a3b8">ClickHouse · Kafka</text>
+    <rect x="18" y="178" width="144" height="46" rx="8" fill="#14261d" stroke="#255238" stroke-width="1"/>
+    <text x="32" y="197" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#f0fdf4">FINTECH · QUANT</text>
+    <text x="32" y="213" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#86efac">ClickHouse · Kafka</text>
 
     <!-- Bottom-Right Node: Enterprise RAG -->
-    <rect x="274" y="178" width="144" height="46" rx="8" fill="#161f30" stroke="#334155" stroke-width="1"/>
-    <text x="288" y="197" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#f1f5f9">RAG &amp; CHATBI</text>
-    <text x="288" y="213" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#94a3b8">Hybrid Search · NL2SQL</text>
+    <rect x="274" y="178" width="144" height="46" rx="8" fill="#14261d" stroke="#255238" stroke-width="1"/>
+    <text x="288" y="197" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#f0fdf4">RAG &amp; CHATBI</text>
+    <text x="288" y="213" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#86efac">Hybrid Search · NL2SQL</text>
   </g>
 </svg>
