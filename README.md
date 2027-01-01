@@ -216,6 +216,7 @@
 
 ## <img src="./assets/navigation/icon-activity.svg" width="20" align="absmiddle" /> GitHub Activity
 
+<!--
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jeffrey-labs/jeffrey-labs/profile-cards/profile-summary-card-output/tokyonight/0-profile-details.svg" />
@@ -236,6 +237,7 @@
     <img width="48%" src="https://raw.githubusercontent.com/jeffrey-labs/jeffrey-labs/profile-cards/profile-summary-card-output/default/1-repos-per-language.svg" alt="Top Languages" />
   </picture>
 </p>
+-->
 
 <p align="center">
   <picture>
